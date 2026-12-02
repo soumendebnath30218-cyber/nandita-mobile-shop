@@ -33,18 +33,18 @@ export default function ServicesSection() {
   return (
     <>
       {/* Why Nabadwip Chooses Nandita Mobile Shop */}
-      <section id="why-us" className="py-16 bg-gradient-to-b from-[#f0f7ff] to-[#f8fbff]">
+      <section id="why-us" className="py-10 sm:py-16 bg-gradient-to-b from-[#f0f7ff] to-[#f8fbff]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0071e3]">
+          <div className="text-center max-w-2xl mx-auto mb-7 sm:mb-10">
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#0071e3]">
               The {shopConfig.shortName} Promise
             </span>
-            <h2 className="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-[#0f172a]">
+            <h2 className="mt-1.5 font-display text-2xl sm:text-4xl font-extrabold text-[#0f172a]">
               Why Nabadwip Trusts {shopConfig.shopName}.
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2">
             {shopConfig.whyChooseUs.map((item, idx) => {
               const Icon = whyIcons[idx] ?? ShieldCheck;
               return (
@@ -54,7 +54,7 @@ export default function ServicesSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.08 }}
-                  className="bg-white rounded-3xl p-7 border border-[#0071e3]/10 shadow-xs"
+                  className="w-[82vw] sm:w-auto shrink-0 snap-center bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 border border-[#0071e3]/10 shadow-xs"
                 >
                   <div className="w-11 h-11 rounded-2xl bg-[#eff6ff] text-[#0071e3] flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5" />
@@ -73,27 +73,27 @@ export default function ServicesSection() {
       </section>
 
       {/* Services + EMI + Accessories */}
-      <section id="services" className="py-16 sm:py-24 bg-[#f8fafc]">
+      <section id="services" className="py-12 sm:py-24 bg-[#f8fafc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-2xl mx-auto mb-14"
+            className="text-center max-w-2xl mx-auto mb-8 sm:mb-14"
           >
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0071e3]">
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#0071e3]">
               Complete Mobile Care
             </span>
-            <h2 className="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-[#0f172a]">
+            <h2 className="mt-1.5 font-display text-2xl sm:text-4xl font-extrabold text-[#0f172a]">
               Sales, Exchange, EMI & Express Repair.
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-[#64748b]">
+            <p className="mt-2 sm:mt-3 text-xs sm:text-base text-[#64748b]">
               Everything you need for your smartphone—handled personally by our experienced team at {shopConfig.shortLocation}.
             </p>
           </motion.div>
 
-          {/* 3 Service Cards */}
-          <div className="grid md:grid-cols-3 gap-6">
+          {/* 3 Service Cards (Swipeable on mobile) */}
+          <div className="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2">
             {shopConfig.services.map((service, idx) => {
               const Icon = serviceIcons[service.id] ?? Wrench;
               return (
@@ -103,7 +103,7 @@ export default function ServicesSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
-                  className="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-[#0071e3]/30 transition-colors"
+                  className="w-[84vw] sm:w-auto shrink-0 snap-center bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-[#0071e3]/30 transition-colors"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-5">

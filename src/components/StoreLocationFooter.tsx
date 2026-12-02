@@ -13,18 +13,18 @@ export default function StoreLocationFooter() {
   return (
     <>
       {/* Testimonials */}
-      <section className="py-16 sm:py-20 bg-white border-t border-slate-100">
+      <section className="py-12 sm:py-20 bg-white border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-xl mx-auto mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0071e3]">
+          <div className="text-center max-w-xl mx-auto mb-7 sm:mb-12">
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#0071e3]">
               Local Reputation Since {shopConfig.establishedYear}
             </span>
-            <h2 className="mt-2 font-display text-3xl font-extrabold text-[#0f172a]">
+            <h2 className="mt-1.5 font-display text-2xl sm:text-3xl font-extrabold text-[#0f172a]">
               Loved by Nabadwip Buyers.
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2">
             {shopConfig.testimonials.map((t, i) => (
               <motion.div
                 key={t.name}
@@ -32,7 +32,7 @@ export default function StoreLocationFooter() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="p-6 rounded-3xl bg-[#f8fafc] border border-slate-200/70 flex flex-col justify-between"
+                className="w-[82vw] sm:w-auto shrink-0 snap-center p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#f8fafc] border border-slate-200/70 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-1 text-amber-400 mb-3">
@@ -59,7 +59,7 @@ export default function StoreLocationFooter() {
       </section>
 
       {/* Visit Store & Google Map */}
-      <section id="location" className="py-16 sm:py-24 bg-[#f0f7ff]/70 border-t border-slate-100">
+      <section id="location" className="py-12 sm:py-24 bg-[#f0f7ff]/70 border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-8 items-stretch">
             {/* Store Card */}
@@ -191,7 +191,7 @@ export default function StoreLocationFooter() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold text-xs sm:text-sm shadow-xl hover:scale-105 active:scale-95 transition-all"
+        className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 p-3.5 sm:px-4 sm:py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold text-xs sm:text-sm shadow-xl hover:scale-105 active:scale-95 transition-all"
       >
         <MessageCircle className="w-5 h-5" />
         <span className="hidden sm:inline">Chat on WhatsApp</span>
